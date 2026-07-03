@@ -1,0 +1,9 @@
+[project]
+name = "agent-tools-skills"
+version = "0.1.0"
+description = "Tool and skill examples for building travel booking agents."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
